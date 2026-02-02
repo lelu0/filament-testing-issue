@@ -1,0 +1,1 @@
+To reproduce error run: `php artisan test --filter='DadTest'`
